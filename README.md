@@ -6,10 +6,10 @@
 
 **A free Windows app that turns a long Twitch, Kick or YouTube stream into a YouTube video, vertical clips for Shorts, TikTok and Reels, thumbnails, and the text to post. The AI runs on your own PC.**
 
-[![Latest release](https://img.shields.io/github/v/release/shoq1ab/toxic-xd-studio-releases?style=for-the-badge&label=Download&color=b200fd)](../../releases/latest)
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-1c0d28?style=for-the-badge)
-![Price: free](https://img.shields.io/badge/Price-Free-1c0d28?style=for-the-badge)
-![AI: 100% local](https://img.shields.io/badge/AI-100%25%20local-1c0d28?style=for-the-badge)
+[![Download the latest version](images/badge-download.svg)](../../releases/latest)
+![Windows 10 and 11](images/badge-windows.svg)
+![Free](images/badge-free.svg)
+![100% local AI](images/badge-local.svg)
 
 [**Download**](../../releases/latest) · [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Getting started](docs/getting-started.md) · [How-to videos](docs/how-to-videos.md) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
 
