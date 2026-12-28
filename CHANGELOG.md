@@ -2,6 +2,17 @@
 
 Every version of Toxic XD Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.11.0] - 2026-12-28
+
+### Added
+- **Feedback inside the app.** Press Feedback at the bottom of the left panel to write what went wrong or what should be better, with a screenshot (Ctrl+V). Without a reporting code, save it as a file and send it yourself.
+- **Automatic problem reports, only if you turn them on.** Got a reporting code from the developer? Enter it in Feedback. When an edit stops, an upload or setup fails or the app has an error, the error, its logs and your PC's parts are sent on their own. Keys, sign-ins, account names and your Windows user name are taken out first. Turn it off at any time.
+- **Answers from the developer.** With reports turned on, answers to your feedback show in the same window, with the version that fixes the problem.
+
+### Fixed
+- **Setup keeps its messages.** What the setup window shows is now also saved in work\logs, so the reason of a problem is still there after the window closes. A Python step that fails is tried a second time.
+- **Errors are no longer silent.** Some unexpected errors in the Studio showed nothing at all. They now show a message.
+
 ## [0.10.0] - 2026-12-27
 
 The first version of Toxic XD Studio.
@@ -13,4 +24,5 @@ The first version of Toxic XD Studio.
 - **Accounts and Analytics.** Send to your own YouTube, TikTok, Instagram and Facebook accounts, and see how the posts do.
 - **Updates.** The app offers each new version and installs it for you.
 
+[0.11.0]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.11.0
 [0.10.0]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.10.0
