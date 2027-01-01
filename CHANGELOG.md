@@ -2,6 +2,16 @@
 
 Every version of Toxic XD Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.11.2] - 2026-12-31
+
+### Added
+- **VODs in their full quality.** The app now downloads a VOD at its own resolution, 1440p and 4K too, and makes the long video in it. YouTube links get their full quality instead of 360p or nothing. Bigger VODs need more disk space and take longer to edit.
+
+### Fixed
+- **VODs that came without a picture.** Twitch shows more than 1080p only to signed-in viewers, so for some VODs the app got just the sound and stopped with "has no video stream". It now says why, and how to use the file you download yourself. Trying again no longer reuses the sound-only file.
+- **Long videos without a highlight.** A playthrough or tournament in which the app found no highlight stopped with an error after the video was made. It now gets its thumbnails, titles and description too.
+- **The window could open empty.** Now and then the middle of the window stayed empty after the start. That no longer happens.
+
 ## [0.11.1] - 2026-12-29
 
 ### Fixed
@@ -30,6 +40,7 @@ The first version of Toxic XD Studio.
 - **Accounts and Analytics.** Send to your own YouTube, TikTok, Instagram and Facebook accounts, and see how the posts do.
 - **Updates.** The app offers each new version and installs it for you.
 
+[0.11.2]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.11.2
 [0.11.1]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.11.1
 [0.11.0]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.11.0
 [0.10.0]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.10.0
