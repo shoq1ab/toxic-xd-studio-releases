@@ -11,7 +11,7 @@
 ![Free](images/badge-free.svg)
 ![100% local AI](images/badge-local.svg)
 
-[**Download**](../../releases/latest) · [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Getting started](docs/getting-started.md) · [How-to videos](docs/how-to-videos.md) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
+[**Download**](../../releases/latest) · [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Getting started](docs/getting-started.md) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -28,7 +28,7 @@ Editing a long stream by hand takes a whole evening. Toxic XD Studio does the fi
 
 You check the result, change what you want, and press **Send**, or post the files yourself.
 
-- **Free and private.** No subscription, no watermark, no cloud editing. Speech-to-text, the language model, the voice and the image models all run on your own PC.
+- **Free and private.** No subscription, no watermark, no cloud editing. Speech-to-text, the language model and the image models all run on your own PC.
 - **Checked against the stream.** Titles, headlines and descriptions are checked against what was said and shown in the video.
 - **You stay in control.** Every pick, cut, title, caption and thumbnail can be changed, by hand or by asking the local AI.
 
@@ -36,16 +36,11 @@ You check the result, change what you want, and press **Send**, or post the file
 
 ## Features
 
-### Seven kinds of video
+### Two kinds of video
 
 | Kind | What you get |
 |---|---|
 | **Highlights** | The best moments, cut tight, about 10 minutes, plus clips |
-| **Playthrough** | The whole session in order, with dead time and slow parts cut, plus clips |
-| **Full playthrough** | Everything, with only waiting screens, menus and silences cut |
-| **Tournament** | Every match whole; only the loading and waiting between matches is cut. One chapter per match |
-| **How-to** | Your recording and a rough script, with a voice-over by a local AI voice or your own ([guide](docs/how-to-videos.md)) |
-| **Topic video** | You talk about a topic, over gameplay clips found in your own videos |
 | **Montage** | Your music and your videos, cut to the beat |
 
 ### Vertical clips
@@ -84,8 +79,8 @@ The edit was made with this app from 30 minutes of a Tekken 8 stream. The accoun
 
 | | |
 |---|---|
-| **Start: seven kinds of video** | **Vertical clips with covers and captions** |
-| ![The start screen with the seven kinds of video](screenshots/new-edit.png) | ![A finished edit with its five vertical clips and the clip player](screenshots/clips.png) |
+| **Start: highlights or a montage** | **Vertical clips with covers and captions** |
+| ![The start screen with Highlights and Montage](screenshots/new-edit.png) | ![A finished edit with its five vertical clips and the clip player](screenshots/clips.png) |
 | **The YouTube edit with its text** | **The Editor (the other player's name is blurred)** |
 | ![The YouTube edit: thumbnail, title options, description and chapters](screenshots/youtube-edit.png) | ![The Editor: preview, timeline and tools](screenshots/editor.png) |
 | **Analytics: all platforms side by side** | **How far from getting paid** |

@@ -9,11 +9,6 @@ Download the setup from [Releases](https://github.com/shoq1ab/toxic-xd-studio-re
 1. Open **Toxic XD Studio** from the desktop.
 2. Choose a style:
    - **Highlights:** about 10 minutes of the best moments, plus clips;
-   - **Playthrough:** the whole session in order, with dead time and slow parts cut, plus clips;
-   - **Full playthrough:** everything, with only waiting screens, menus and silences cut;
-   - **Tournament:** every match kept whole; only the loading and waiting between matches is cut. You check the matches first;
-   - **How-to:** a gameplay recording plus your rough script ([guide](how-to-videos.md));
-   - **Topic video:** you talk about a topic, over gameplay clips found in your own videos;
    - **Montage:** your music and your videos, cut to the beat.
 3. Give it a VOD in one of these ways:
    - paste a **Twitch, Kick or YouTube VOD link** in the box at the top;
