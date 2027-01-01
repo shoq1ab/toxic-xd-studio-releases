@@ -46,7 +46,7 @@ You can post in three ways:
 Open **Analytics** for views, followers and top posts on every account you connected. **Show sample data** shows the page before you connect one.
 
 ## 6. Free up space
-After you post, choose **Free up footage** from the **…** menu of the edit to remove the working files and footage the edit no longer needs.
+After you post, choose **Free up footage** from the **…** menu of the edit to remove the working files and footage the edit no longer needs. Tick **Other finished videos** for videos you uploaded yourself, and **Downloaded VOD** for the stream itself, usually the largest file.
 
 ## Make it yours
 - **Intro and style** holds the intro and outro, the editing style and the sounds. Toxic XD's intro and outro are set from the start: change or remove them here.

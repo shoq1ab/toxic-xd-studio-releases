@@ -2,6 +2,14 @@
 
 Every version of Toxic XD Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.13.1] - 2027-01-01
+
+### Fixed
+- **Free up footage really deletes your videos.** Videos you uploaded yourself, instead of sending them from the app, can now be deleted too: tick Other finished videos. Videos waiting in the posting plan stay.
+- **An open video no longer stops Free up footage.** A video loaded in the app's own player could keep everything from being deleted. If another program still has a file open, the app now names it and deletes the rest.
+- **See what is still on your PC.** After freeing up, the app says what is left and how big it is. The downloaded VOD is usually the largest part and is only deleted when you tick it.
+- **No Send button without a video.** A clip whose file was freed no longer offers Send.
+
 ## [0.13.0] - 2027-01-01
 
 ### Added
@@ -68,6 +76,7 @@ The first version of Toxic XD Studio.
 - **Accounts and Analytics.** Send to your own YouTube, TikTok, Instagram and Facebook accounts, and see how the posts do.
 - **Updates.** The app offers each new version and installs it for you.
 
+[0.13.1]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.13.1
 [0.13.0]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.13.0
 [0.12.0]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.12.0
 [0.11.2]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.11.2
