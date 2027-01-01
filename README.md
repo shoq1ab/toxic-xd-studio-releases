@@ -65,32 +65,42 @@ You check the result, change what you want, and press **Send**, or post the file
 
 ### Posting and Analytics
 - **Send** to YouTube, TikTok (drafts), Instagram Reels and Facebook Reels (drafts). A step-by-step guide connects each account.
+- **Check your clips one by one** *(new in 0.13.0)*: each clip plays large, and you press Keep or Skip.
+- **Posting plan** *(new in 0.13.0)*: a day and time for every video and clip on every platform. Nothing goes out before you confirm the list.
+- **Comments** *(new in 0.13.0)* from YouTube, Instagram and Facebook in one list, with reply ideas from the local AI. You press Send.
+- **Manage your edits** *(new in 0.13.0)*: search, rename, delete and restore.
 - **Analytics** for all four side by side: views per day, top posts, a posting calendar, your best posting times, and how far you are from each platform's monetization.
 - **Free up footage** removes the files an edit no longer needs after you post it.
 - **Updates itself:** the app tells you when a new version is out and installs it when you say so.
 
 ## Screenshots
 
-The edit was made with this app from 30 minutes of a Tekken 8 stream. The accounts and the numbers in Analytics are made-up samples.
+The edit was made with this app from 20 minutes of a Tekken 8 stream; the players' names are blurred. The accounts, comments and numbers are made-up samples.
 
-**Clip covers from one stream**
+**Clip covers from a stream**
 
-![Five clip covers made from the real game frames](screenshots/covers.jpg)
+![Clip covers made from the real game frames](screenshots/covers.jpg)
 
 | | |
 |---|---|
-| **Start: highlights or a montage** | **Vertical clips with covers and captions** |
-| ![The start screen with Highlights and Montage](screenshots/new-edit.png) | ![A finished edit with its five vertical clips and the clip player](screenshots/clips.png) |
-| **The YouTube edit with its text** | **The Editor (the other player's name is blurred)** |
-| ![The YouTube edit: thumbnail, title options, description and chapters](screenshots/youtube-edit.png) | ![The Editor: preview, timeline and tools](screenshots/editor.png) |
+| **Home: what is waiting for you** | **Check your clips one by one** |
+| ![Home with the newest edit and what to do next](screenshots/home.png) | ![A clip playing large between Skip and Keep](screenshots/check-clips.png) |
+| **A finished edit with its clips** | **The YouTube video and its text** |
+| ![A finished edit with its five vertical clips](screenshots/clips.png) | ![The YouTube edit with its thumbnail and tools](screenshots/youtube-edit.png) |
+| **The Editor** | **The posting plan** |
+| ![The Editor: preview, timeline and tools](screenshots/editor.png) | ![The posting plan with a day and time for every video and clip](screenshots/posting-plan.png) |
+| **Comments from every platform** | **Manage your edits** |
+| ![Sample comments with reply ideas](screenshots/comments.png) | ![The Edits page with rename, open folder, free up and delete](screenshots/edits.png) |
 | **Analytics: all platforms side by side** | **How far from getting paid** |
 | ![The Analytics overview with sample numbers](screenshots/analytics.png) | ![The Monetization tab with sample numbers](screenshots/monetization.png) |
 | **The posting calendar** | **Connect your accounts** |
-| ![The posting calendar with sample posts](screenshots/calendar.png) | ![The Accounts window with sample accounts](screenshots/accounts.png) |
+| ![The posting calendar with sample posts](screenshots/calendar.png) | ![The Accounts page with sample accounts](screenshots/accounts.png) |
+| **Start an edit** |  |
+| ![The New edit page with the kinds of video](screenshots/new-edit.png) |  |
 
 **Toxic XD's intro and outro, and the editing style**
 
-<img src="screenshots/intro-outro-style.png" alt="The Intro, outro and style window with Toxic XD's intro and outro set" width="640">
+<img src="screenshots/intro-outro-style.png" alt="The Intro and style page with Toxic XD's intro and outro set" width="640">
 
 ## Install
 
