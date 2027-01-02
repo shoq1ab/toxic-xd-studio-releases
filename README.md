@@ -49,6 +49,10 @@ You check the result, change what you want, and press **Send**, or post the file
 - **Captions** that stay clear of the like, comment and share buttons.
 - **Sound effects** made on your PC, or your own effects and music.
 
+### Tell the AI what to change
+
+Type what you want in your own words, such as "cut the first 5 seconds and zoom in on the knockout". The AI on your PC suggests the changes, you tick what you like.
+
 ### The Editor
 - A timeline over your VOD: trim to the frame, split, reorder, or add any part.
 - Zoom in on something, change the colours, fix captions, and add memes: pictures, GIFs, videos, sounds or big words.

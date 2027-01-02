@@ -2,6 +2,13 @@
 
 Every version of Toxic XD Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.14.0] - 2027-01-01
+
+### Added
+- **Tell the AI what to change.** Type what you want in your own words, such as "cut the first 5 seconds and zoom in on the knockout". The box is above your clips, above the long video and in the Editor, for one clip, every clip or the long video.
+- **You decide what is used.** The AI on your PC answers with a list of changes in plain words, with their times. Untick what you don't want. Nothing changes before you press Make these changes, and one Undo in the Editor takes back the timeline changes.
+- **It tells you what it can't do.** Music, speed, and things that are only seen and not said are not possible. The box says so instead of guessing.
+
 ## [0.13.2] - 2027-01-01
 
 ### Added
@@ -81,6 +88,7 @@ The first version of Toxic XD Studio.
 - **Accounts and Analytics.** Send to your own YouTube, TikTok, Instagram and Facebook accounts, and see how the posts do.
 - **Updates.** The app offers each new version and installs it for you.
 
+[0.14.0]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.14.0
 [0.13.2]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.13.2
 [0.13.1]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.13.1
 [0.13.0]: https://github.com/shoq1ab/toxic-xd-studio-releases/releases/tag/v0.13.0
